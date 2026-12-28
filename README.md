@@ -5,7 +5,7 @@ An interactive timeline of Victor Hugo's life and works.
 **Visit:** https://jhow031295-lang.github.io/chronotope/
 
 ## About
-This project visually organizes events from nine works
+This project visually organizes events from some works
 by Victor Hugo alongside the author's life,
 for students, teachers and readers.
 
