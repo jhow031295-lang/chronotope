@@ -25,4 +25,4 @@ Jonathas dos Santos Benvindo, Master's student in
 French Literature at Sorbonne Université.
 
 ## License
-AGPL-3.0
+© 2026 Jonathas Benvindo. Todos os direitos reservados.
